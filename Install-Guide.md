@@ -1,4 +1,8 @@
-# Install Guide
+### Archlinux
+```
+yaourt -S marketo-git
+```
+
 ### Ubuntu
 **Note**: this only has been tested in Ubuntu15.10, and marketo do not support Ubuntu14.04 due to lack of some dependancies
 ``` bash
