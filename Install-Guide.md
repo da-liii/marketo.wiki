@@ -1,4 +1,5 @@
 ### Archlinux
+please read https://aur.archlinux.org/packages/marketo-git/ before (in case of dependency problems) 
 ```
 yaourt -S marketo-git
 ```
