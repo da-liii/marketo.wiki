@@ -24,3 +24,6 @@ ln -s /usr/lib/libmdcpp.so.1.0 /usr/lib/libmdcpp.so
 dpkg-buildpackage -us -uc -b
 sudo dpkg -i ../marketo*deb
 ```
+
+### OpenSUSE
+You can find packaged marketo here: https://software.opensuse.org/package/marketo?search_term=marketo
