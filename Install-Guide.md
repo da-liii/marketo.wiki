@@ -7,7 +7,12 @@ yaourt -S marketo-git
 ### Ubuntu
 **Note**: this only has been tested in Ubuntu15.10, and marketo do not support Ubuntu14.04 due to lack of some dependancies
 
-You may install from [ppa](https://launchpad.net/~zhsj/+archive/ubuntu/marketo)
+You may install from [ppa](https://launchpad.net/~zhsj/+archive/ubuntu/marketo):
+``` bash
+sudo add-apt-repository ppa:zhsj/marketo
+sudo apt update
+sudo apt install marketo
+```
 
 or compile it yourself:
 ``` bash
